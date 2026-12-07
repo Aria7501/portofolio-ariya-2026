@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0d"/>
+      <stop offset="50%" stop-color="#141419"/>
+      <stop offset="100%" stop-color="#0d111a"/>
+    </linearGradient>
+    <linearGradient id="dualGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="840" fill="url(#bg3)"/>
+  <rect x="30" y="30" width="1140" height="780" rx="16" fill="none" stroke="url(#dualGrad)" stroke-width="2"/>
+  <rect x="44" y="44" width="1112" height="752" rx="12" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <rect x="320" y="78" width="560" height="34" rx="17" fill="rgba(255,255,255,0.04)" stroke="rgba(225,29,72,0.45)" stroke-width="1"/>
+  <text x="600" y="100" text-anchor="middle" fill="#f3f4f6" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.8">LINUX INFRASTRUCTURE &amp; NETWORK ADMINISTRATION</text>
+
+  <text x="600" y="176" text-anchor="middle" fill="#f3f4f6" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="2.5">SERTIFIKAT KOMPETENSI TEKNIS</text>
+  <text x="600" y="214" text-anchor="middle" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">ADMINISTRASI JARINGAN &amp; SISTEM OPERASI LINUX (UBUNTU &amp; DEBIAN 13)</text>
+  <rect x="420" y="236" width="360" height="3.5" rx="2" fill="url(#dualGrad)"/>
+
+  <text x="600" y="298" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="18">Diberikan kepada:</text>
+  <text x="600" y="366" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="1.5">ARIYA NUR</text>
+  <text x="600" y="406" text-anchor="middle" fill="#60a5fa" font-family="Consolas, monospace" font-size="19" font-weight="600">Network Systems Administrator • Politeknik Negeri Sambas</text>
+
+  <g transform="translate(150, 452)">
+    <rect x="0" y="0" width="900" height="140" rx="12" fill="rgba(20,20,25,0.85)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="450" y="34" text-anchor="middle" fill="#9ca3af" font-family="Consolas, monospace" font-size="13" letter-spacing="1.5">KOMPETENSI INTI YANG TERVERIFIKASI</text>
+    <text x="450" y="72" text-anchor="middle" fill="#e5e7eb" font-family="Consolas, monospace" font-size="16" font-weight="600">[✓] BIND9 DNS Server   [✓] Apache2 / VirtualHost   [✓] UFW Firewall Hardening</text>
+    <text x="450" y="106" text-anchor="middle" fill="#e5e7eb" font-family="Consolas, monospace" font-size="16" font-weight="600">[✓] Postfix &amp; Dovecot Mail Server   [✓] OpenSSH   [✓] Bash, Cron &amp; Systemd Timer</text>
+  </g>
+
+  <g transform="translate(600, 682)">
+    <circle cx="0" cy="0" r="50" fill="rgba(225,29,72,0.1)" stroke="#e11d48" stroke-width="2"/>
+    <text x="0" y="-7" text-anchor="middle" fill="#f3f4f6" font-family="Consolas, monospace" font-size="12" font-weight="700">SYSADMIN</text>
+    <text x="0" y="10" text-anchor="middle" fill="#60a5fa" font-family="Consolas, monospace" font-size="11" font-weight="700">UBUNTU /</text>
+    <text x="0" y="25" text-anchor="middle" fill="#fda4af" font-family="Consolas, monospace" font-size="11" font-weight="700">DEBIAN 13</text>
+  </g>
+
+  <line x1="130" y1="700" x2="380" y2="700" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+  <text x="255" y="725" text-anchor="middle" fill="#e5e7eb" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Laboratorium Jaringan Komputer</text>
+  <text x="255" y="746" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="13">Politeknik Negeri Sambas</text>
+
+  <line x1="820" y1="700" x2="1070" y2="700" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+  <text x="945" y="725" text-anchor="middle" fill="#e5e7eb" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Verified Competency</text>
+  <text x="945" y="746" text-anchor="middle" fill="#9ca3af" font-family="Consolas, monospace" font-size="12">ID: LINUX-NET-2026</text>
+</svg>
