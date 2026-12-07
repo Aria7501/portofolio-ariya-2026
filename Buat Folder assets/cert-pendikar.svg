@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0c12"/>
+      <stop offset="50%" stop-color="#13151f"/>
+      <stop offset="100%" stop-color="#090a0e"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <pattern id="grid1" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,255,255,0.025)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="840" fill="url(#bg1)"/>
+  <rect width="1200" height="840" fill="url(#grid1)"/>
+
+  <rect x="30" y="30" width="1140" height="780" rx="16" fill="none" stroke="rgba(225,29,72,0.45)" stroke-width="2"/>
+  <rect x="44" y="44" width="1112" height="752" rx="12" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <rect x="390" y="78" width="420" height="34" rx="17" fill="rgba(225,29,72,0.12)" stroke="rgba(225,29,72,0.4)" stroke-width="1"/>
+  <text x="600" y="100" text-anchor="middle" fill="#fda4af" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">POLITEKNIK NEGERI SAMBAS • POLTESA</text>
+
+  <text x="600" y="180" text-anchor="middle" fill="#f3f4f6" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="3.5">SERTIFIKAT PENDIKAR</text>
+  <text x="600" y="218" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.5">PENDIDIKAN KARAKTER &amp; KEPEMIMPINAN • MANAJEMEN INFORMATIKA</text>
+  <rect x="440" y="242" width="320" height="3.5" rx="2" fill="url(#accent1)"/>
+
+  <text x="600" y="315" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="18">Diberikan sebagai penghargaan kepada:</text>
+  <text x="600" y="388" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="1.5">ARIYA NUR</text>
+  <text x="600" y="428" text-anchor="middle" fill="#60a5fa" font-family="Consolas, monospace" font-size="19" font-weight="600">Program Studi D3 Manajemen Informatika • Politeknik Negeri Sambas</text>
+
+  <text x="600" y="496" text-anchor="middle" fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="19">Telah menyelesaikan program Pendidikan Karakter (PENDIKAR)</text>
+  <text x="600" y="528" text-anchor="middle" fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="19">dengan fokus etika profesional, kolaborasi tim, dan kepemimpinan</text>
+  <text x="600" y="560" text-anchor="middle" fill="#d1d5db" font-family="Segoe UI, Arial, sans-serif" font-size="19">dengan predikat <tspan fill="#fda4af" font-weight="700">SANGAT BAIK</tspan>.</text>
+
+  <g transform="translate(600, 682)">
+    <circle cx="0" cy="0" r="52" fill="rgba(225,29,72,0.1)" stroke="#e11d48" stroke-width="2" stroke-dasharray="6 4"/>
+    <circle cx="0" cy="0" r="39" fill="rgba(59,130,246,0.08)" stroke="#3b82f6" stroke-width="1.2"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#f3f4f6" font-family="Consolas, monospace" font-size="11" font-weight="700">VERIFIED</text>
+    <text x="0" y="13" text-anchor="middle" fill="#fda4af" font-family="Consolas, monospace" font-size="11" font-weight="700">POLTESA</text>
+  </g>
+
+  <line x1="130" y1="700" x2="380" y2="700" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+  <text x="255" y="725" text-anchor="middle" fill="#e5e7eb" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Ketua Prodi Manajemen Informatika</text>
+  <text x="255" y="746" text-anchor="middle" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="13">Politeknik Negeri Sambas</text>
+
+  <line x1="820" y1="700" x2="1070" y2="700" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+  <text x="945" y="725" text-anchor="middle" fill="#e5e7eb" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Panitia Pelaksana PENDIKAR</text>
+  <text x="945" y="746" text-anchor="middle" fill="#9ca3af" font-family="Consolas, monospace" font-size="12">Credential: PDK/MI/POLTESA</text>
+</svg>
