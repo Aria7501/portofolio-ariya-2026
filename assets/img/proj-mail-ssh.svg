@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <rect width="600" height="420" fill="#0d0d11"/>
+  <circle cx="300" cy="185" r="110" fill="rgba(220,20,60,0.08)" stroke="rgba(220,20,60,0.45)" stroke-width="1.5"/>
+  <g stroke="#f4f4f6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="242" y="148" width="116" height="76" rx="10" stroke="#DC143C"/>
+    <polyline points="244,154 300,194 356,154" stroke="#DC143C"/>
+  </g>
+  <rect x="135" y="328" width="330" height="36" rx="18" fill="#16161d" stroke="#2a2a35" stroke-width="1"/>
+  <text x="300" y="351" text-anchor="middle" fill="#9ca3af" font-family="Consolas, monospace" font-size="14" font-weight="600">POSTFIX • DOVECOT • OPENSSH</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <rect width="600" height="420" fill="#0d0d11"/>
+  <circle cx="300" cy="185" r="110" fill="rgba(220,20,60,0.08)" stroke="rgba(220,20,60,0.45)" stroke-width="1.5"/>
+  <g stroke="#DC143C" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="246" y="144" width="108" height="82" rx="10"/>
+    <polyline points="266,174 284,188 266,202"/>
+    <line x1="296" y1="202" x2="332" y2="202"/>
+  </g>
+  <rect x="130" y="328" width="340" height="36" rx="18" fill="#16161d" stroke="#2a2a35" stroke-width="1"/>
+  <text x="300" y="351" text-anchor="middle" fill="#9ca3af" font-family="Consolas, monospace" font-size="14" font-weight="600">BASH • SYSTEMD TIMER • MARIADB</text>
+</svg>
